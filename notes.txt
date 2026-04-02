@@ -1,0 +1,4 @@
+Project: 3I/ATLAS orbit and observability analysis
+
+This repository contains the final Colab notebook used for the video.
+The notebook computes Sun distance, Earth distance, speed, and solar elongation.
